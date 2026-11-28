@@ -27,4 +27,10 @@ NASA 的浏览器端 3D 可视化应用合集，利用真实任务数据和图�
 
 ---
 
+## Live Music & 3D Visualization
 
+### [StagePeek](https://stagepeek.live/)
+
+Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global stadiums, arenas, domes, and theatres with realistic 1x–10x smartphone camera zoom framing and End / Thrust Runway / 360° stage layouts.
+
+**Tags:** `concerts` · `3D` · `WebGL` · `seating-map` · `interactive`
