@@ -27,4 +27,18 @@ NASA 的浏览器端 3D 可视化应用合集，利用真实任务数据和图�
 
 ---
 
+## Games & Interactive Simulations
 
+### [桥梁压力测试 · BRIDGE STRESS TEST](https://antgames.ai/zh/play/bridge-stress-test/)
+
+免费网页物理造桥模拟游戏：用木材、麻绳、铁和钢材在铁路缺口上画桥，鸣笛试车。颜色实时显示每根杆子的受压与受拉，垮桥时慢动作回放指出断裂位置，含 60 关、沙盒、每日一桥和关卡编辑器（中英文界面，无需注册，不靠花钱变强）。
+
+**Tags:** `physics` · `simulation` · `bridge` · `interactive` · `browser-game`
+
+### [战舰工坊 · WARSHIP WORKSHOP](https://antgames.ai/zh/play/warship-workshop/#play)
+
+免费 3D 太空战舰建造与自动对决网页游戏：用 289 种零件与 30 种船体设计战舰，定好战术点击开战自动对决，挑战 1000 名在线天梯（中英文界面，无需下载或注册，不靠花钱变强）。
+
+**Tags:** `3D` · `space` · `strategy` · `interactive` · `browser-game`
+
+---
